@@ -16,9 +16,14 @@ This project performs Data Preprocessing, Cleaning, Data Merging, and Explorator
 * Seaborn & Matplotlib
 
 ## 🚀 How to Run
-1. Place Olist CSV datasets in the project root directory.
-2. 🚀 How to Run
 
-1. Download the original dataset from [Kaggle Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce).
-2. Extract and place the Olist CSV datasets in the project root directory.
-3. Run data preparation: `python data_preparation.py`
+1. **Download the Dataset:** Download the original dataset from [Kaggle Brazilian E-Commerce Dataset](https://kaggle.com).
+2. **Place CSV Files:** Extract the downloaded zip file and place all the Olist CSV datasets directly into the project root directory.
+3. **Install Dependencies:** (Optional but recommended) Make sure you have Pandas, NumPy, Seaborn, and Matplotlib installed.
+4. **Run the Analysis:** Execute the scripts in the following order to clean and analyze the data:
+   ```bash
+   python load_data.py
+   python clean_data.py
+   python merge_data.py
+   python eda_analysis.py
+   ```
