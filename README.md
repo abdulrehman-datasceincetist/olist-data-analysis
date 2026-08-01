@@ -17,6 +17,8 @@ This project performs Data Preprocessing, Cleaning, Data Merging, and Explorator
 
 ## 🚀 How to Run
 1. Place Olist CSV datasets in the project root directory.
-2. Run data preparation:
-   ```bash
-   python data_preparation.py
+2. 🚀 How to Run
+
+1. Download the original dataset from [Kaggle Brazilian E-Commerce Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce).
+2. Extract and place the Olist CSV datasets in the project root directory.
+3. Run data preparation: `python data_preparation.py`
